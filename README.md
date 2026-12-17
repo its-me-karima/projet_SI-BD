@@ -17,11 +17,11 @@
 **Remarque :** Les rôles et responsabilités spécifiques de chaque membre seront définis ultérieurement, au fur et à mesure de l'avancement du projet et de la répartition des tâches.
 
 **Variante :** V__  
-**Secteur :** ____
+**Secteur :** Fintech
 
 ## Présentation
 
-LaunchPad est un système d'information destiné à gérer et suivre un programme d'accompagnement de projets. Il permet aux différents acteurs (coordination, évaluateurs, mentors et direction) de gérer les candidatures, d'évaluer les projets, d'assurer le suivi des participants et de consulter des tableaux de bord pour faciliter la prise de décision.
+LaunchPad est un système d'information destiné à gérer et suivre un programme d'incubation de startups étudiantes. Il permet aux différents acteurs (coordination, évaluateurs, mentors et direction) de gérer les candidatures, d'évaluer les projets, d'assurer le suivi des participants et de consulter des tableaux de bord pour faciliter la prise de décision.
 
 ## Organisation du travail
 
