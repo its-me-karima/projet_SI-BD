@@ -16,7 +16,7 @@
 
 **Remarque :** Les rôles et responsabilités spécifiques de chaque membre seront définis ultérieurement, au fur et à mesure de l'avancement du projet et de la répartition des tâches.
 
-**Variante :** V07 
+**Variante :** V02
 **Secteur :** Fintech
 
 ## Présentation
